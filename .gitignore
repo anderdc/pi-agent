@@ -1,0 +1,26 @@
+# secrets / auth
+auth.json
+.credentials.json
+*.key
+*.pem
+
+# volatile runtime state
+sessions/
+cache/
+tmp/
+logs/
+*.log
+
+# generated/model/provider caches
+models-store.json
+last-models-update.json
+
+# machine-local trust/session state
+trust.json
+
+# local package installs (if any)
+npm/
+git/
+
+# prompt backups from symlink migration
+prompts.backup-*/

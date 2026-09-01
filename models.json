@@ -1,0 +1,79 @@
+{
+  "providers": {
+    "ollama": {
+      "baseUrl": "http://localhost:11434/v1",
+      "api": "openai-completions",
+      "apiKey": "ollama",
+      "compat": {
+        "supportsDeveloperRole": false,
+        "supportsReasoningEffort": false,
+        "maxTokensField": "max_tokens"
+      },
+      "models": [
+        {
+          "id": "qwen3.6-35b-code-64k:latest",
+          "name": "Qwen 3.6 35B Code 64k Local",
+          "input": ["text"],
+          "contextWindow": 65536,
+          "maxTokens": 8192
+        },
+        {
+          "id": "qwen3.6-35b-code-32k:latest",
+          "name": "Qwen 3.6 35B Code 32k Local",
+          "input": ["text"],
+          "contextWindow": 32768,
+          "maxTokens": 8192
+        },
+        {
+          "id": "qwen3.6:35b-a3b",
+          "name": "Qwen 3.6 35B A3B Local",
+          "input": ["text"],
+          "contextWindow": 8192,
+          "maxTokens": 8192
+        },
+        {
+          "id": "qwen3-30b-chat:latest",
+          "name": "Qwen 3 30B Chat 16k Local",
+          "input": ["text"],
+          "contextWindow": 16384,
+          "maxTokens": 8192
+        },
+        {
+          "id": "qwen3:30b",
+          "name": "Qwen 3 30B Local",
+          "input": ["text"],
+          "contextWindow": 8192,
+          "maxTokens": 8192
+        },
+        {
+          "id": "gemma4-e4b-128k:latest",
+          "name": "Gemma 4 E4B 128k Local",
+          "input": ["text"],
+          "contextWindow": 131072,
+          "maxTokens": 8192
+        },
+        {
+          "id": "gemma4:e4b",
+          "name": "Gemma 4 E4B Local",
+          "input": ["text"],
+          "contextWindow": 8192,
+          "maxTokens": 8192
+        },
+        {
+          "id": "gemma4-26b-64k:latest",
+          "name": "Gemma 4 26B 64k Local",
+          "input": ["text"],
+          "contextWindow": 65536,
+          "maxTokens": 8192
+        },
+        {
+          "id": "gemma4:26b",
+          "name": "Gemma 4 26B Local",
+          "input": ["text"],
+          "contextWindow": 8192,
+          "maxTokens": 8192
+        }
+      ]
+    }
+  }
+}
