@@ -1,9 +1,18 @@
 {
-  "lastChangelogVersion": "0.84.4",
+  "collapseChangelog": true,
+  "quietStartup": true,
+  "lastChangelogVersion": "1.8.0",
   "theme": "dark",
-  "defaultProvider": "openai-codex",
-  "defaultModel": "gpt-5.5",
+  "defaultProvider": "chutes",
+  "defaultModel": "deepseek-ai/DeepSeek-V4-Flash-0731-TEE",
   "defaultThinkingLevel": "medium",
+  "enabledModels": [
+    "openai-codex/gpt-6.[1-9]*",
+    "ollama/*",
+    "llama-*/*",
+    "chutes/*/*",
+    "engy/*"
+  ],
   "skills": [
     "~/.claude/skills"
   ]
