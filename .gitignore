@@ -39,3 +39,10 @@ extensions/orca-*
 extensions/omarchy
 skills/omarchy
 skills/omarchy-*
+
+# THIS machine's local models (GPU box only): the file and the extension that loads it
+local-models.json
+extensions/local-models.ts
+
+# Chutes model list cache, written by extensions/chutes-models.ts
+chutes-models.cache.json

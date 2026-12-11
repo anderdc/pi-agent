@@ -1,10 +1,9 @@
 {
   "collapseChangelog": true,
   "quietStartup": true,
-  "lastChangelogVersion": "1.8.0",
   "theme": "dark",
   "defaultProvider": "chutes",
-  "defaultModel": "deepseek-ai/DeepSeek-V4-Flash-0731-TEE",
+  "defaultModel": "zai-org/GLM-5.1-TEE",
   "defaultThinkingLevel": "medium",
   "enabledModels": [
     "openai-codex/gpt-6.[1-9]*",
@@ -15,5 +14,11 @@
   ],
   "skills": [
     "~/.claude/skills"
+  ],
+  "prompts": [
+    "~/.claude/commands"
+  ],
+  "packages": [
+    "npm:pi-tps-meter@3.0.4"
   ]
 }
