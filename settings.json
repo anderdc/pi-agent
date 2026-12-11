@@ -20,5 +20,7 @@
   ],
   "packages": [
     "npm:pi-tps-meter@3.0.4"
-  ]
+  ],
+  "lastChangelogVersion": "1.9.1",
+  "radiusIntroShown": true
 }
