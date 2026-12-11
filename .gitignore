@@ -46,3 +46,8 @@ extensions/local-models.ts
 
 # Chutes model list cache, written by extensions/chutes-models.ts
 chutes-models.cache.json
+
+# per-machine: global instructions link (ln -s ~/.claude/CLAUDE.md ~/.pi/agent/AGENTS.md)
+# and the GitHub owners trust-own-repos.ts auto-trusts
+AGENTS.md
+trusted-github-owners.txt
