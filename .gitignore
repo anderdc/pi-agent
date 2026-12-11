@@ -51,3 +51,8 @@ extensions/local-models.ts
 # and the GitHub owners trust-own-repos.ts auto-trusts
 AGENTS.md
 trusted-github-owners.txt
+
+# per-machine pi-web-access link (machines without Omarchy web tools)
+extensions/pi-web-access
+pi-web-access/
+web-search-cache/
