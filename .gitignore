@@ -51,7 +51,3 @@ extensions/local-models.ts
 # and the GitHub owners trust-own-repos.ts auto-trusts
 AGENTS.md
 trusted-github-owners.txt
-
-# pi-web-access runtime data
-pi-web-access/
-web-search-cache/
