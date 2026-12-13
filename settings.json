@@ -6,7 +6,6 @@
   "defaultModel": "zai-org/GLM-5.1-TEE",
   "defaultThinkingLevel": "medium",
   "enabledModels": [
-    "openai-codex/gpt-6.[1-9]*",
     "ollama/*",
     "llama-*/*",
     "chutes/*/*",
